@@ -33,12 +33,12 @@
 
 * **Problem Statement ID:*SIH26053*
 * **Problem Statement Title:*Adaptive Variable Resolution 2.5D Lidar Mapping for Dynamic Environment Perception*
-* **Theme / Category:*Software*
+* **Theme / Category:*Smart Vehicles*
 
 
 #### PS#2
 
 * **Problem Statement ID:*SIH26139*
 * **Problem Statement Title:*Hybrid Quantum Machine Learning Platform for Early Disease Detection*
-* **Theme / Category:*Software*
+* **Theme / Category:*MedTech / BioTech / HealthTech*
 
