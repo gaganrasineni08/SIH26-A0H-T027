@@ -12,7 +12,7 @@
 |         Role    |         👤 Name         |   🎓 Roll Number      |     ⚧️ Gender   |    🏫 Department / Programme   |
 |:---------------:|:------------------------|:----------------------:|:---------------:|:-------------------------------:| 
 |   Team Leader   |   R Gagan Chowdary      |    CB.AI.U4AID25145    |      Male       |             AIDS                |  
-|    Member 2     |   Pamuri Yuva Charan    |    CB.AI.U4QTS250      |      Male       |             AIDS-QT             |  
+|    Member 2     |   Pamuri Yuva Charan    |    CB.AI.U4QTS25035    |      Male       |             AIDS-QT             |  
 |    Member 3     |   C Sai Hardhik Reddy   |    CB.AI.U4AID25112    |      Male       |             AIDS                |  
 |    Member 4     |   K Srivaas Reddy       |    CB.AI.U4AAR25027    |      Male       |             AIDS-AAR            |   
 |    Member 5     |   Dayala Yasmitha Sree  |    CB.SC.U4AIE25111    |     Female      |             AIE                 |  
