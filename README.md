@@ -5,18 +5,18 @@
   <img src="assets/images/header.png" width=921 />
 </p>
 
-## SIH26-A0H-TXXX
+## SIH26-A0H-T027
 ### Team Details
-#### **Team Name** <<Insert Your Team Name>> <br/>
+#### **Team Name** <<Qurios>> <br/>
 #### Team Members
 |         Role    |         👤 Name         |   🎓 Roll Number      |     ⚧️ Gender   |    🏫 Department / Programme   |
 |:---------------:|:------------------------|:----------------------:|:---------------:|:-------------------------------:| 
-|   Team Leader   |                         |                        |                 |                                 |  
-|    Member 2     |                         |                        |                 |                                 |  
-|    Member 3     |                         |                        |                 |                                 |  
-|    Member 4     |                         |                        |                 |                                 |   
-|    Member 5     |                         |                        |                 |                                 |  
-|    Member 6     |                         |                        |     Female      |                                 |   
+|   Team Leader   |   R Gagan Chowdary      |    CB.AI.U4AID25145    |      Male       |             AIDS                |  
+|    Member 2     |   Pamuri Yuva Charan    |    CB.AI.U4QTS250      |      Male       |             AIDS-QT             |  
+|    Member 3     |   C Sai Hardhik Reddy   |    CB.AI.U4AID25112    |      Male       |             AIDS                |  
+|    Member 4     |   K Srivaas Reddy       |    CB.AI.U4AAR25027    |      Male       |             AIDS-AAR            |   
+|    Member 5     |   Dayala Yasmitha Sree  |    CB.SC.U4AIE25111    |     Female      |             AIE                 |  
+|    Member 6     |   Aparna Shree G        |    CB.SC.U4AIE25104    |     Female      |             AIE                 |   
 
 #### Mentor Details
 
