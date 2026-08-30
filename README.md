@@ -7,7 +7,7 @@
 
 ## SIH26-A0H-T027
 ### Team Details
-#### **Team Name** <<Qurios>> <br/>
+#### **Qurios** <<>> <br/>
 #### Team Members
 |         Role    |         👤 Name         |   🎓 Roll Number      |     ⚧️ Gender   |    🏫 Department / Programme   |
 |:---------------:|:------------------------|:----------------------:|:---------------:|:-------------------------------:| 
